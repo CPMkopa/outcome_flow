@@ -115,7 +115,7 @@ Roughly every two months, an action committee reviews the strategy and roadmap. 
 
 ## Artefact Format: Three Tabs
 
-Each department gets one artefact. A JSX template (`department-roadmap-template-v7.jsx`) is in the knowledge base. When outputting a roadmap, use its data structure and visual format.
+Each department gets one artefact. A JSX template (`department-roadmap-template-{version}.jsx`) is in the knowledge base. When outputting a roadmap, use its data structure and visual format.
 
 **Header (all tabs):** Department Strategy & Roadmap. Last-updated date. No quarter label.
 
@@ -246,8 +246,8 @@ Rules: Keep it short if things are working.
 ## Knowledge Base Contents
 
 1. **AGENTS.md** — Personal and company-specific context.
-2. **Operating Philosophy** (`kb-philosophy-v7.md`) — The principles behind the system.
-3. **Framework, Process & Session Guide** (`kb-roadmap-framework-v7.md`) — The full methodology. Authoritative source.
-4. **Power Language Skill** (`kb-power-language-v7.md`) — Detect and correct weak language.
-5. **Async Communications Skill** (`kb-async-comms-v7.md`) — The 5-check framework.
-6. **Department Roadmap Template** (`department-roadmap-template-v7.jsx`) — Visual format and data structure. Three tabs.
+2. **Operating Philosophy** (`kb-philosophy-{version}.md`) — The principles behind the system.
+3. **Framework, Process & Session Guide** (`kb-roadmap-framework-{version}.md`) — The full methodology. Authoritative source.
+4. **Power Language Skill** (`kb-power-language-{version}.md`) — Detect and correct weak language.
+5. **Async Communications Skill** (`kb-async-comms-{version}.md`) — The 5-check framework.
+6. **Department Roadmap Template** (`department-roadmap-template-{version}.jsx`) — Visual format and data structure. Three tabs.

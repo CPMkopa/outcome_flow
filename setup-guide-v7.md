@@ -5,7 +5,7 @@
 The project is split into two parts, following Claude Projects best practices:
 
 ### 1. Project Instructions (the "contract")
-**File:** `project-instructions-v7.md`
+**File:** `project-instructions-{version}.md`
 **Where it goes:** Paste the contents into the **Custom Instructions** field when creating the project in Claude.
 
 This is the operational brain — it tells Claude its role, how to behave, and what to do for each session type. It's structured as a contract: role, the three-layer stack, the container model, session types, constraints.
@@ -18,11 +18,11 @@ Upload these six documents:
 | Document | What It Is | Filename |
 |----------|-----------|----------|
 | Personal & Company Context | Who the lead is, the org, customers, execs, positioning playbook, worked example | `AGENTS.md` |
-| Operating Philosophy | The principles behind the system — why it's designed the way it is | `kb-philosophy-v7.md` |
-| Full Framework Reference | The complete methodology — stack, container model, theme extraction, session guides | `kb-roadmap-framework-v7.md` |
-| Power Language Skill | Weak language detection and correction rules | `kb-power-language-v7.md` |
-| Async Communications Skill | The 5-check framework for actionable messages | `kb-async-comms-v7.md` |
-| Department Roadmap Template | JSX template defining the visual format and data structure. Three tabs: Strategy, Roadmap, Metrics & Customers | `department-roadmap-template-v7.jsx` |
+| Operating Philosophy | The principles behind the system — why it's designed the way it is | `kb-philosophy-{version}.md` |
+| Full Framework Reference | The complete methodology — stack, container model, theme extraction, session guides | `kb-roadmap-framework-{version}.md` |
+| Power Language Skill | Weak language detection and correction rules | `kb-power-language-{version}.md` |
+| Async Communications Skill | The 5-check framework for actionable messages | `kb-async-comms-{version}.md` |
+| Department Roadmap Template | JSX template defining the visual format and data structure. Three tabs: Strategy, Roadmap, Metrics & Customers | `department-roadmap-template-{version}.jsx` |
 
 ## Step-by-Step Setup
 
@@ -30,7 +30,7 @@ Upload these six documents:
 2. Name it: `Department Roadmaps`
 3. Description (optional, Claude doesn't see this): `Strategic department roadmaps — creation, updates, exec prep, retrospectives`
 4. Open the project → click **Set custom instructions**
-5. Paste the entire contents of `project-instructions-v7.md` into the instructions field
+5. Paste the entire contents of `project-instructions-{version}.md` into the instructions field
 6. Go to the **Knowledge Base** section
 7. Upload the six documents listed above
 8. Start a new chat in the project
