@@ -22,7 +22,7 @@ Upload these six documents:
 | Full Framework Reference | The complete methodology — stack, container model, theme extraction, session guides | `kb-roadmap-framework-v7.md` |
 | Power Language Skill | Weak language detection and correction rules | `kb-power-language-v7.md` |
 | Async Communications Skill | The 5-check framework for actionable messages | `kb-async-comms-v7.md` |
-| Department Roadmap Template | JSX template defining the visual format and data structure. Three tabs: Strategy, Roadmap, Metrics & Customers | `department-roadmap-template-v7.jsx` |
+| Department Roadmap Template | JSX template defining the visual format and data structure. Three tabs: Strategy, Roadmap, Metrics & Customers | `department-roadmap-template.jsx` |
 
 ## Step-by-Step Setup
 
